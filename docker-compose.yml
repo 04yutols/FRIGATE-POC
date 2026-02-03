@@ -1,0 +1,68 @@
+version: "3.9"
+
+services:
+  frigate:
+    container_name: frigate
+    restart: unless-stopped
+    image: ghcr.io/blakeblackshear/frigate:stable
+    shm_size: "64mb" # カメラが多いなら大きくする
+    # devices:
+      # Coral TPUがある場合 (なければコメントアウト)
+      # - /dev/bus/usb:/dev/bus/usb
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./config:/config
+      # ⬇️ 【重要】ここをNASのパスに変更！
+      # Macでマウントしたパス (/Volumes/...) を指定します
+      - /Volumes/home/frigate:/media/frigate
+      # Coral TPUがない場合のCPU推論用 (任意)
+      - type: tmpfs 
+        target: /tmp/cache
+        tmpfs:
+          size: 1000000000
+    ports:
+      - "5001:5000"
+      - "8554:8554" # RTSP feeds
+
+  # ⬇️ 【新規】ここからAI番犬の設定
+  ai-guard:
+    container_name: ai_guard
+    build: . # 同じフォルダのDockerfileを使う
+    restart: unless-stopped
+    environment:
+      # コンテナ内からFrigateへのアクセスURL
+      # "localhost" ではなく サービス名 "frigate" になる点に注意！
+      - FRIGATE_URL=http://frigate:5000
+    volumes:
+      # GCPの認証情報(JSON)が必要な場合はここをマウント
+      # - ./gcp-key.json:/app/gcp-key.json
+      # Mac上の認証情報(~/.config/gcloud)を共有する場合:
+      - ~/.config/gcloud:/root/.config/gcloud
+    depends_on:
+      - frigate # Frigateが起動してから動く
+  # ==============================
+  # ⬇️ ここから新規追加エリア
+  # ==============================
+
+  # 1. 伝言板 (MQTT Broker)
+  mqtt:
+    container_name: mosquitto
+    image: eclipse-mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+
+  # 2. 司令塔 (Home Assistant)
+  homeassistant:
+    container_name: homeassistant
+    image: "ghcr.io/home-assistant/home-assistant:stable"
+    volumes:
+      - ./ha_config:/config
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+    ports:
+      - "8123:8123" # ⭕️ 明示的にポートを繋ぐ

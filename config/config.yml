@@ -1,0 +1,62 @@
+# ==========================================
+# 認証をオフにする設定 (ここを追加！)
+# ==========================================
+auth:
+  enabled: False
+
+
+mqtt:
+  enabled: True
+  host: mqtt # Dockerコンテナ名の "mqtt" を指定
+  port: 1883
+  # user: ... (今回は認証なしなのでコメントアウト)
+  # password: ...
+
+cameras:
+  tapo_c211:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: rtsp://04yutols:Tukune12@192.168.32.166:554/stream1
+          roles:
+            - record
+        - path: rtsp://04yutols:Tukune12@192.168.32.166:554/stream1
+          roles:
+            - detect
+            - audio
+    detect:
+      width: 640
+      height: 360
+      fps: 5
+    record:
+      enabled: true
+      retain:
+        days: 3
+        mode: motion
+      alerts:
+        retain:
+          days: 3
+      detections:
+        retain:
+          days: 3
+    snapshots:
+      enabled: true
+    objects:
+      track:
+        - person
+        - dog
+    audio:
+      enabled: true
+      listen:
+        - bark        #吠える声
+        - whine       # クンクン鳴く声 / 遠吠え
+        - cat         # 猫 (もし必要なら)
+        - yell        # 人の叫び声 (防犯用)
+        - glass_break # ガラスが割れる音 (防犯用)
+
+detectors:
+  cpu1:
+    type: cpu
+detect:
+  enabled: true
+version: 0.16-0

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "minor_version": 1,
+  "key": "person",
+  "data": {
+    "items": [
+      {
+        "id": "da_gu_you_dou",
+        "name": "大谷優斗",
+        "user_id": "9af64ce0ff0e438f97abeaee5da5db0b",
+        "device_trackers": []
+      }
+    ]
+  }
+}

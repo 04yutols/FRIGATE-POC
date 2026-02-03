@@ -1,0 +1,67 @@
+1770079922: mosquitto version 2.1.0 starting
+1770079922: Config loaded from /mosquitto/config/mosquitto.conf.
+1770079922: Bridge support available.
+1770079922: Persistence support available.
+1770079922: TLS support available.
+1770079922: TLS-PSK support available.
+1770079922: Websockets support available.
+1770079922: Opening ipv4 listen socket on port 1883.
+1770079922: Opening ipv6 listen socket on port 1883.
+1770079922: mosquitto version 2.1.0 running
+1770079926: New connection from 172.25.0.3:39785 on port 1883.
+1770079926: New client connected from 172.25.0.3:39785 as frigate (p4, c1, k60).
+1770080237: mosquitto version 2.1.0 terminating
+1770080237: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770080266: mosquitto version 2.1.0 starting
+1770080266: Config loaded from /mosquitto/config/mosquitto.conf.
+1770080266: Bridge support available.
+1770080266: Persistence support available.
+1770080266: TLS support available.
+1770080266: TLS-PSK support available.
+1770080266: Websockets support available.
+1770080266: Opening ipv4 listen socket on port 1883.
+1770080266: Opening ipv6 listen socket on port 1883.
+1770080266: mosquitto version 2.1.0 running
+1770080270: New connection from 172.26.0.3:49129 on port 1883.
+1770080270: New client connected from 172.26.0.3:49129 as frigate (p4, c1, k60).
+1770087102: mosquitto version 2.1.0 starting
+1770087102: Config loaded from /mosquitto/config/mosquitto.conf.
+1770087102: Bridge support available.
+1770087102: Persistence support available.
+1770087102: TLS support available.
+1770087102: TLS-PSK support available.
+1770087102: Websockets support available.
+1770087102: Opening ipv4 listen socket on port 1883.
+1770087102: Opening ipv6 listen socket on port 1883.
+1770087102: mosquitto version 2.1.0 running
+1770087107: New connection from 172.26.0.4:41803 on port 1883.
+1770087107: New client connected from 172.26.0.4:41803 as frigate (p4, c1, k60).
+1770087171: New connection from 172.26.0.3:33365 on port 1883.
+1770087171: New client connected from 172.26.0.3:33365 as 2BRnoLLux2d2mUD5E9YLUZ (p4, c1, k60, u'04yutols').
+1770087171: Client 2BRnoLLux2d2mUD5E9YLUZ disconnected.
+1770087171: New connection from 172.26.0.3:36707 on port 1883.
+1770087171: New client connected from 172.26.0.3:36707 as 2jZSqbIW8elCgZoXOriKNl (p4, c1, k60, u'04yutols').
+1770087391: Client 2jZSqbIW8elCgZoXOriKNl closed its connection.
+1770087399: New connection from 172.26.0.3:58463 on port 1883.
+1770087399: New client connected from 172.26.0.3:58463 as 2f1UlvUoIQeIO3bzVdNciM (p4, c1, k60, u'04yutols').
+1770088046: Client 2f1UlvUoIQeIO3bzVdNciM closed its connection.
+1770088051: New connection from 172.26.0.3:59109 on port 1883.
+1770088051: New client connected from 172.26.0.3:59109 as 4oSso9JL20VXsYbx1LFhzw (p4, c1, k60, u'04yutols').
+1770088579: Client frigate closed its connection.
+1770088582: New connection from 172.26.0.4:48329 on port 1883.
+1770088582: New client connected from 172.26.0.4:48329 as frigate (p4, c1, k60).
+1770088903: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770090704: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770092505: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770094306: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770096107: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770097908: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770099709: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770101510: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770101993: Client 4oSso9JL20VXsYbx1LFhzw closed its connection.
+1770101998: New connection from 172.26.0.3:51623 on port 1883.
+1770101998: New client connected from 172.26.0.3:51623 as 2KjfuJko8iBHGQaTuCNvQb (p4, c1, k60, u'04yutols').
+1770103311: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770105112: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770106913: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770108714: Saving in-memory database to /mosquitto/data//mosquitto.db.

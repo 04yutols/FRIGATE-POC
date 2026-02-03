@@ -1,0 +1,14 @@
+2026-02-03 15:59:57.298 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration frigate which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-02-03 15:59:57.301 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration hacs which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-02-03 15:59:57.303 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration frigate which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-02-03 15:59:57.304 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration hacs which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-02-03 16:00:14.869 ERROR (MainThread) [custom_components.frigate.api] Error fetching information from http://ccab4aaf-frigate:5000/api/login: Cannot connect to host ccab4aaf-frigate:5000 ssl:default [Domain name not found]
+2026-02-03 16:00:23.030 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://frigate:5000/api/login: Unauthorized
+2026-02-03 16:00:54.233 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://frigate:5000/api/login: Unauthorized
+2026-02-03 16:00:57.478 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://frigate:5000/api/login: Unauthorized
+2026-02-03 16:02:25.072 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://frigate:5000/api/login: Unauthorized
+2026-02-03 16:02:34.735 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://frigate:5000/api/login: Unauthorized
+2026-02-03 16:03:06.881 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://host.docker.internal:5001/api/login: Unauthorized
+2026-02-03 16:03:13.254 ERROR (MainThread) [custom_components.frigate.api] Unauthorized (401) error for URL http://host.docker.internal:5001/api/login: Unauthorized
+2026-02-03 18:07:51.864 ERROR (MainThread) [custom_components.frigate.api] Timeout error fetching information from http://frigate:5000/api/stats: 
+2026-02-03 18:07:51.867 ERROR (MainThread) [custom_components.frigate] Error fetching frigate data: 

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "minor_version": 9,
+  "key": "core.area_registry",
+  "data": {
+    "areas": [
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:sofa",
+        "id": "rihinkurumu",
+        "labels": [],
+        "name": "リビングルーム",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-02-03T00:59:07.207510+00:00",
+        "modified_at": "2026-02-03T00:59:07.207511+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:stove",
+        "id": "tai_suo",
+        "labels": [],
+        "name": "台所",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-02-03T00:59:07.207672+00:00",
+        "modified_at": "2026-02-03T00:59:07.207672+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:bed",
+        "id": "qin_shi",
+        "labels": [],
+        "name": "寝室",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-02-03T00:59:07.207705+00:00",
+        "modified_at": "2026-02-03T00:59:07.207706+00:00"
+      }
+    ]
+  }
+}

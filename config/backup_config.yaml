@@ -1,0 +1,42 @@
+mqtt:
+  enabled: False
+
+cameras:
+  tapo_c211:
+    enabled: True
+    ffmpeg:
+      inputs:
+        - path: rtsp://04yutols:Tukune12@192.168.32.166:554/stream1
+          roles:
+            - record
+        - path: rtsp://04yutols:Tukune12@192.168.32.166:554/stream1
+          roles:
+            - detect
+            - audio
+    detect:
+      width: 640
+      height: 360
+      fps: 5
+    record:
+      enabled: True
+      retain:
+        days: 3
+        mode: motion
+      events:
+        retain:
+          default: 3
+          mode: motion
+    snapshots:
+      enabled: True
+    objects:
+      track:
+        - person
+        - dog
+    audio:
+      enabled: True
+      listen:
+        - bark
+
+detectors:
+  cpu1:
+    type: cpu
