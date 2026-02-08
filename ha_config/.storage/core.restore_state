@@ -4,42 +4,175 @@
   "key": "core.restore_state",
   "data": [
     {
-      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-02-03T06:59:58.006548+00:00","last_reported":"2026-02-03T06:59:58.006548+00:00","last_updated":"2026-02-03T06:59:58.006548+00:00","context":{"id":"01KGH4T0DP8QPC0VTK2MR22029","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-02-03T09:50:34.282812+00:00","last_reported":"2026-02-03T09:50:34.282812+00:00","last_updated":"2026-02-03T09:50:34.282812+00:00","context":{"id":"01KGHEJCSAEAZ7RNM2PC7EFDNF","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     },
     {
-      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-02-03T06:59:58.030190+00:00","last_reported":"2026-02-03T06:59:58.030190+00:00","last_updated":"2026-02-03T06:59:58.030190+00:00","context":{"id":"01KGH4T0EEGXQCASM4C0XQNN3P","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-02-03T09:50:34.338639+00:00","last_reported":"2026-02-03T09:50:34.338639+00:00","last_updated":"2026-02-03T09:50:34.338639+00:00","context":{"id":"01KGHEJCV29S5Y6Y2TD2C0H360","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     },
     {
-      "state": {"entity_id":"person.da_gu_you_dou","state":"unknown","attributes":{"editable":true,"id":"da_gu_you_dou","device_trackers":[],"user_id":"9af64ce0ff0e438f97abeaee5da5db0b","friendly_name":"大谷優斗"},"last_changed":"2026-02-03T06:59:58.149856+00:00","last_reported":"2026-02-03T06:59:59.956862+00:00","last_updated":"2026-02-03T06:59:59.956862+00:00","context":{"id":"01KGH4T2AMWRKZEJZB4G6TG5GA","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.da_gu_you_dou","state":"not_home","attributes":{"editable":true,"id":"da_gu_you_dou","device_trackers":["device_tracker.yuutosumaho"],"latitude":35.846075012763286,"longitude":139.55004384338034,"gps_accuracy":5,"source":"device_tracker.yuutosumaho","user_id":"9af64ce0ff0e438f97abeaee5da5db0b","friendly_name":"大谷優斗"},"last_changed":"2026-02-03T11:18:04.831461+00:00","last_reported":"2026-02-03T12:58:49.473087+00:00","last_updated":"2026-02-03T12:58:49.473087+00:00","context":{"id":"01KGHSB3810B6198TZXQYXMYFM","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     },
     {
-      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-02-03T06:59:58.747591+00:00","last_reported":"2026-02-03T06:59:58.747591+00:00","last_updated":"2026-02-03T06:59:58.747591+00:00","context":{"id":"01KGH4T14VCQCM5BX6RDXJ8P26","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-02-03T09:50:35.666133+00:00","last_reported":"2026-02-03T09:50:35.666133+00:00","last_updated":"2026-02-03T09:50:35.666133+00:00","context":{"id":"01KGHEJE4JKQW5MWV8HKWCSSKT","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     },
     {
-      "state": {"entity_id":"update.hacs_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2.0.5","in_progress":false,"latest_version":"2.0.5","release_summary":null,"release_url":"https://github.com/hacs/integration/releases/2.0.5","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/hacs/icon.png","friendly_name":"HACS update","supported_features":23},"last_changed":"2026-02-03T06:59:58.815090+00:00","last_reported":"2026-02-03T06:59:58.815090+00:00","last_updated":"2026-02-03T06:59:58.815090+00:00","context":{"id":"01KGH4T16ZBCMK0KNAQTM0NE79","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"update.hacs_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2.0.5","in_progress":false,"latest_version":"2.0.5","release_summary":null,"release_url":"https://github.com/hacs/integration/releases/2.0.5","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/hacs/icon.png","friendly_name":"HACS update","supported_features":23},"last_changed":"2026-02-03T09:50:35.693493+00:00","last_reported":"2026-02-03T09:50:35.693493+00:00","last_updated":"2026-02-03T09:50:35.693493+00:00","context":{"id":"01KGHEJE5DRY6Y9G42RY02JZGX","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     },
     {
-      "state": {"entity_id":"update.frigate_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v5.14.1","in_progress":false,"latest_version":"v5.14.1","release_summary":null,"release_url":"https://github.com/blakeblackshear/frigate-hass-integration/releases/v5.14.1","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/frigate/icon.png","friendly_name":"Frigate update","supported_features":23},"last_changed":"2026-02-03T06:59:58.815194+00:00","last_reported":"2026-02-03T06:59:58.815194+00:00","last_updated":"2026-02-03T06:59:58.815194+00:00","context":{"id":"01KGH4T16ZNDDV5X3QQZ2AQQ7H","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"update.frigate_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v5.14.1","in_progress":false,"latest_version":"v5.14.1","release_summary":null,"release_url":"https://github.com/blakeblackshear/frigate-hass-integration/releases/v5.14.1","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/frigate/icon.png","friendly_name":"Frigate update","supported_features":23},"last_changed":"2026-02-03T09:50:35.693676+00:00","last_reported":"2026-02-03T09:50:35.693676+00:00","last_updated":"2026-02-03T09:50:35.693676+00:00","context":{"id":"01KGHEJE5D7FN0GZG6A2ZXAF09","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     },
     {
-      "state": {"entity_id":"update.frigate_server","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"0.16.4","in_progress":false,"latest_version":"0.16.4","release_summary":null,"release_url":"https://github.com/blakeblackshear/frigate/releases/tag/v0.16.4","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/frigate/icon.png","friendly_name":"Frigate Server","supported_features":0},"last_changed":"2026-02-03T09:07:56.879017+00:00","last_reported":"2026-02-03T09:14:56.877552+00:00","last_updated":"2026-02-03T09:07:56.879017+00:00","context":{"id":"01KGHC4BAFXB70G4GDREZMQVPX","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.ai_guard_urgency","state":"unavailable","attributes":{"icon":"mdi:alert-circle","friendly_name":"AI Guard Urgency"},"last_changed":"2026-02-03T15:13:16.627553+00:00","last_reported":"2026-02-03T15:13:16.627553+00:00","last_updated":"2026-02-03T15:13:16.627553+00:00","context":{"id":"01KGJ119AKY96WMC2F8TEM6TDW","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "low",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.ai_guard_message","state":"unavailable","attributes":{"icon":"mdi:message-text","friendly_name":"AI Guard Message"},"last_changed":"2026-02-03T15:13:16.627676+00:00","last_reported":"2026-02-03T15:13:16.627676+00:00","last_updated":"2026-02-03T15:13:16.627676+00:00","context":{"id":"01KGJ119AKS2AAFRKA3YH7XX4D","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "犬がクッションの上で寝ています。",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.ai_guard_action","state":"unavailable","attributes":{"icon":"mdi:cctv","friendly_name":"AI Guard Action"},"last_changed":"2026-02-03T15:13:16.627807+00:00","last_reported":"2026-02-03T15:13:16.627807+00:00","last_updated":"2026-02-03T15:13:16.627807+00:00","context":{"id":"01KGJ119AKS5BP4QX9SDFH5J8Y","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "寝ている",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"update.frigate_server","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"0.16.4","in_progress":false,"latest_version":"0.16.4","release_summary":null,"release_url":"https://github.com/blakeblackshear/frigate/releases/tag/v0.16.4","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/frigate/icon.png","friendly_name":"Frigate Server","supported_features":0},"last_changed":"2026-02-03T09:50:36.917747+00:00","last_reported":"2026-02-03T09:50:36.917747+00:00","last_updated":"2026-02-03T09:50:36.917747+00:00","context":{"id":"01KGHEJFBNN04D229KXHRKEK7V","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-02-03T09:14:59.822983+00:00"
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.yuutosumaho","state":"not_home","attributes":{"source_type":"gps","battery_level":80,"latitude":35.846075012763286,"longitude":139.55004384338034,"gps_accuracy":5,"altitude":12.285973572074035,"vertical_accuracy":30,"friendly_name":"ゆうとスマホ"},"last_changed":"2026-02-03T12:58:49.471352+00:00","last_reported":"2026-02-03T12:58:49.471352+00:00","last_updated":"2026-02-03T12:58:49.471352+00:00","context":{"id":"01KGHSB37Z9ZTWW9YY8BH9YPZK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_storage","state":"unavailable","attributes":{"unit_of_measurement":"% available","icon":"mdi:dots-square","friendly_name":"ゆうとスマホ Storage"},"last_changed":"2026-02-03T11:17:55.769315+00:00","last_reported":"2026-02-03T11:17:56.004338+00:00","last_updated":"2026-02-03T11:17:55.769315+00:00","context":{"id":"01KGHKJBDSGEK7B4QSYQS2PP6S","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": "% available"
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_battery_state","state":"Not Charging","attributes":{"Low Power Mode":false,"icon":"mdi:battery-80","friendly_name":"ゆうとスマホ Battery State"},"last_changed":"2026-02-03T11:17:55.514029+00:00","last_reported":"2026-02-03T11:17:56.004314+00:00","last_updated":"2026-02-03T11:17:55.514029+00:00","context":{"id":"01KGHKJB5TJSD2225JHGZH7HCN","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Not Charging",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_bssid","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ BSSID"},"last_changed":"2026-02-03T11:17:55.769442+00:00","last_reported":"2026-02-03T11:17:56.004377+00:00","last_updated":"2026-02-03T11:17:55.769442+00:00","context":{"id":"01KGHKJBDS0ZASM823R14WAHYG","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_sim_2","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ SIM 2"},"last_changed":"2026-02-03T11:17:55.769543+00:00","last_reported":"2026-02-03T11:17:56.004431+00:00","last_updated":"2026-02-03T11:17:55.769543+00:00","context":{"id":"01KGHKJBDS8A9827S2SCXNNAEZ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_battery_level","state":"80","attributes":{"unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-80","friendly_name":"ゆうとスマホ Battery Level"},"last_changed":"2026-02-03T12:21:49.123028+00:00","last_reported":"2026-02-03T12:34:25.796139+00:00","last_updated":"2026-02-03T12:21:49.123028+00:00","context":{"id":"01KGHQ7AY3NKADKTBY1WKV6Q07","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 80,
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_ssid","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ SSID"},"last_changed":"2026-02-03T11:17:55.769386+00:00","last_reported":"2026-02-03T11:17:56.004359+00:00","last_updated":"2026-02-03T11:17:55.769386+00:00","context":{"id":"01KGHKJBDSZJCJ8MD21AHNR65A","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_connection_type","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ Connection Type"},"last_changed":"2026-02-03T11:17:55.769482+00:00","last_reported":"2026-02-03T11:17:56.004396+00:00","last_updated":"2026-02-03T11:17:55.769482+00:00","context":{"id":"01KGHKJBDS6CSHH3N7GN7PKPT8","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_sim_1","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ SIM 1"},"last_changed":"2026-02-03T11:17:55.769510+00:00","last_reported":"2026-02-03T11:17:56.004414+00:00","last_updated":"2026-02-03T11:17:55.769510+00:00","context":{"id":"01KGHKJBDSEESQARH33G79B84V","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_location_permission","state":"Authorized Always","attributes":{"icon":"mdi:map","friendly_name":"ゆうとスマホ Location permission"},"last_changed":"2026-02-03T11:18:05.467870+00:00","last_reported":"2026-02-03T11:18:05.467870+00:00","last_updated":"2026-02-03T11:18:05.467870+00:00","context":{"id":"01KGHKJMWVCBFQB7YTGMKWEF6J","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Authorized Always",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_geocoded_location","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ Geocoded Location"},"last_changed":"2026-02-03T11:18:05.466967+00:00","last_reported":"2026-02-03T11:18:05.466967+00:00","last_updated":"2026-02-03T11:18:05.466967+00:00","context":{"id":"01KGHKJMWT0DMERYX2MVQ1BRVM","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_audio_output","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ Audio Output"},"last_changed":"2026-02-03T11:17:55.769702+00:00","last_reported":"2026-02-03T11:17:56.004507+00:00","last_updated":"2026-02-03T11:17:55.769702+00:00","context":{"id":"01KGHKJBDSSADVQVPPXA5G2RAT","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_app_version","state":"2026.1.1","attributes":{"icon":"mdi:cellphone","friendly_name":"ゆうとスマホ App Version"},"last_changed":"2026-02-03T11:17:55.577580+00:00","last_reported":"2026-02-03T11:17:56.004469+00:00","last_updated":"2026-02-03T11:17:55.577580+00:00","context":{"id":"01KGHKJB7S5Y4N4F415A50A59Z","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "2026.1.1",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.yuutosumaho_last_update_trigger","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"ゆうとスマホ Last Update Trigger"},"last_changed":"2026-02-03T11:17:55.769585+00:00","last_reported":"2026-02-03T11:17:56.004450+00:00","last_updated":"2026-02-03T11:17:55.769585+00:00","context":{"id":"01KGHKJBDS86GHGYDMMP5ER0TY","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2026-02-03T15:13:16.662241+00:00"
     }
   ]
 }

@@ -9,3 +9,23 @@ frontend:
 automation: !include automations.yaml
 script: !include scripts.yaml
 scene: !include scenes.yaml
+# ⬇️ これを追加 (MQTTセンサーの設定)
+mqtt:
+  sensor:
+    - name: "AI Guard Urgency"
+      unique_id: ai_guard_urgency
+      state_topic: "ai_guard/event"
+      value_template: "{{ value_json.urgency }}"
+      icon: mdi:alert-circle
+
+    - name: "AI Guard Message"
+      unique_id: ai_guard_message
+      state_topic: "ai_guard/event"
+      value_template: "{{ value_json.comment }}"
+      icon: mdi:message-text
+
+    - name: "AI Guard Action"
+      unique_id: ai_guard_action
+      state_topic: "ai_guard/event"
+      value_template: "{{ value_json.action }}"
+      icon: mdi:cctv

@@ -65,3 +65,140 @@
 1770105112: Saving in-memory database to /mosquitto/data//mosquitto.db.
 1770106913: Saving in-memory database to /mosquitto/data//mosquitto.db.
 1770108714: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770110515: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770112179: mosquitto version 2.1.0 terminating
+1770112179: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770112226: mosquitto version 2.1.0 starting
+1770112226: Config loaded from /mosquitto/config/mosquitto.conf.
+1770112226: Bridge support available.
+1770112226: Persistence support available.
+1770112226: TLS support available.
+1770112226: TLS-PSK support available.
+1770112226: Websockets support available.
+1770112226: Opening ipv4 listen socket on port 1883.
+1770112226: Opening ipv6 listen socket on port 1883.
+1770112226: mosquitto version 2.1.0 running
+1770112230: New connection from 172.18.0.2:35839 on port 1883.
+1770112230: New client connected from 172.18.0.2:35839 as frigate (p4, c1, k60).
+1770112235: New connection from 172.18.0.4:54361 on port 1883.
+1770112235: New client connected from 172.18.0.4:54361 as 6qsRZvPPzwQalHJJRHh7H8 (p4, c1, k60, u'04yutols').
+1770112308: New connection from 172.18.0.5:35313 on port 1883.
+1770112308: New client connected from 172.18.0.5:35313 as ai_guard_python (p4, c1, k60).
+1770112308: Client ai_guard_python disconnected.
+1770112587: New connection from 172.18.0.5:51717 on port 1883.
+1770112587: New client connected from 172.18.0.5:51717 as ai_guard_python (p4, c1, k60).
+1770112587: Client ai_guard_python disconnected.
+1770112651: New connection from 172.18.0.5:38283 on port 1883.
+1770112651: New client connected from 172.18.0.5:38283 as ai_guard_python (p4, c1, k60).
+1770112651: Client ai_guard_python disconnected.
+1770112767: New connection from 172.18.0.5:54383 on port 1883.
+1770112767: New client connected from 172.18.0.5:54383 as ai_guard_python (p4, c1, k60).
+1770112767: Client ai_guard_python disconnected.
+1770112858: New connection from 172.18.0.5:46395 on port 1883.
+1770112858: New client connected from 172.18.0.5:46395 as ai_guard_python (p4, c1, k60).
+1770112858: Client ai_guard_python disconnected.
+1770112890: New connection from 172.18.0.5:56939 on port 1883.
+1770112890: New client connected from 172.18.0.5:56939 as ai_guard_python (p4, c1, k60).
+1770112890: Client ai_guard_python disconnected.
+1770113597: New connection from 172.18.0.5:47289 on port 1883.
+1770113597: New client connected from 172.18.0.5:47289 as ai_guard_python (p4, c1, k60).
+1770113597: Client ai_guard_python disconnected.
+1770113683: New connection from 172.18.0.5:37971 on port 1883.
+1770113683: New client connected from 172.18.0.5:37971 as ai_guard_python (p4, c1, k60).
+1770113683: Client ai_guard_python disconnected.
+1770113903: New connection from 172.18.0.5:32851 on port 1883.
+1770113903: New client connected from 172.18.0.5:32851 as ai_guard_python (p4, c1, k60).
+1770113903: Client ai_guard_python disconnected.
+1770113943: New connection from 172.18.0.5:60339 on port 1883.
+1770113943: New client connected from 172.18.0.5:60339 as ai_guard_python (p4, c1, k60).
+1770113943: Client ai_guard_python disconnected.
+1770113999: New connection from 172.18.0.5:33573 on port 1883.
+1770113999: New client connected from 172.18.0.5:33573 as ai_guard_python (p4, c1, k60).
+1770113999: Client ai_guard_python disconnected.
+1770114027: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770114112: New connection from 172.18.0.5:58145 on port 1883.
+1770114112: New client connected from 172.18.0.5:58145 as ai_guard_python (p4, c1, k60).
+1770114112: Client ai_guard_python disconnected.
+1770114150: New connection from 172.18.0.5:41891 on port 1883.
+1770114150: New client connected from 172.18.0.5:41891 as ai_guard_python (p4, c1, k60).
+1770114150: Client ai_guard_python disconnected.
+1770114289: New connection from 172.18.0.5:52285 on port 1883.
+1770114289: New client connected from 172.18.0.5:52285 as ai_guard_python (p4, c1, k60).
+1770114289: Client ai_guard_python disconnected.
+1770114346: New connection from 172.18.0.5:41261 on port 1883.
+1770114346: New client connected from 172.18.0.5:41261 as ai_guard_python (p4, c1, k60).
+1770114346: Client ai_guard_python disconnected.
+1770114403: New connection from 172.18.0.5:56301 on port 1883.
+1770114403: New client connected from 172.18.0.5:56301 as ai_guard_python (p4, c1, k60).
+1770114403: Client ai_guard_python disconnected.
+1770114447: New connection from 172.18.0.5:39115 on port 1883.
+1770114447: New client connected from 172.18.0.5:39115 as ai_guard_python (p4, c1, k60).
+1770114447: Client ai_guard_python disconnected.
+1770114485: New connection from 172.18.0.5:37971 on port 1883.
+1770114485: New client connected from 172.18.0.5:37971 as ai_guard_python (p4, c1, k60).
+1770114485: Client ai_guard_python disconnected.
+1770114507: New connection from 172.18.0.5:55957 on port 1883.
+1770114507: New client connected from 172.18.0.5:55957 as ai_guard_python (p4, c1, k60).
+1770114507: Client ai_guard_python disconnected.
+1770114530: New connection from 172.18.0.5:58831 on port 1883.
+1770114530: New client connected from 172.18.0.5:58831 as ai_guard_python (p4, c1, k60).
+1770114530: Client ai_guard_python disconnected.
+1770114628: New connection from 172.18.0.5:37751 on port 1883.
+1770114628: New client connected from 172.18.0.5:37751 as ai_guard_python (p4, c1, k60).
+1770114628: Client ai_guard_python disconnected.
+1770114685: New connection from 172.18.0.5:42269 on port 1883.
+1770114685: New client connected from 172.18.0.5:42269 as ai_guard_python (p4, c1, k60).
+1770114685: Client ai_guard_python disconnected.
+1770114711: New connection from 172.18.0.5:53667 on port 1883.
+1770114711: New client connected from 172.18.0.5:53667 as ai_guard_python (p4, c1, k60).
+1770114711: Client ai_guard_python disconnected.
+1770114758: New connection from 172.18.0.5:48085 on port 1883.
+1770114758: New client connected from 172.18.0.5:48085 as ai_guard_python (p4, c1, k60).
+1770114758: Client ai_guard_python disconnected.
+1770114783: New connection from 172.18.0.5:40801 on port 1883.
+1770114783: New client connected from 172.18.0.5:40801 as ai_guard_python (p4, c1, k60).
+1770114783: Client ai_guard_python disconnected.
+1770115000: New connection from 172.18.0.5:40259 on port 1883.
+1770115000: New client connected from 172.18.0.5:40259 as ai_guard_python (p4, c1, k60).
+1770115000: Client ai_guard_python disconnected.
+1770115053: New connection from 172.18.0.5:36045 on port 1883.
+1770115053: New client connected from 172.18.0.5:36045 as ai_guard_python (p4, c1, k60).
+1770115053: Client ai_guard_python disconnected.
+1770115107: New connection from 172.18.0.5:38547 on port 1883.
+1770115107: New client connected from 172.18.0.5:38547 as ai_guard_python (p4, c1, k60).
+1770115107: Client ai_guard_python disconnected.
+1770115189: New connection from 172.18.0.5:35265 on port 1883.
+1770115189: New client connected from 172.18.0.5:35265 as ai_guard_python (p4, c1, k60).
+1770115189: Client ai_guard_python disconnected.
+1770115238: New connection from 172.18.0.5:43819 on port 1883.
+1770115238: New client connected from 172.18.0.5:43819 as ai_guard_python (p4, c1, k60).
+1770115238: Client ai_guard_python disconnected.
+1770115367: New connection from 172.18.0.5:39447 on port 1883.
+1770115367: New client connected from 172.18.0.5:39447 as ai_guard_python (p4, c1, k60).
+1770115367: Client ai_guard_python disconnected.
+1770115457: New connection from 172.18.0.5:43181 on port 1883.
+1770115457: New client connected from 172.18.0.5:43181 as ai_guard_python (p4, c1, k60).
+1770115457: Client ai_guard_python disconnected.
+1770115501: New connection from 172.18.0.5:60483 on port 1883.
+1770115501: New client connected from 172.18.0.5:60483 as ai_guard_python (p4, c1, k60).
+1770115501: Client ai_guard_python disconnected.
+1770115606: New connection from 172.18.0.5:59431 on port 1883.
+1770115606: New client connected from 172.18.0.5:59431 as ai_guard_python (p4, c1, k60).
+1770115606: Client ai_guard_python disconnected.
+1770115828: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770117629: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770119430: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770121231: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770123032: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770124833: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770126634: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770128435: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770130236: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1770130440: New connection from 172.18.0.5:39923 on port 1883.
+1770130440: New client connected from 172.18.0.5:39923 as ai_guard_python (p4, c1, k60).
+1770130440: Client ai_guard_python disconnected.
+1770130869: New connection from 172.18.0.5:40727 on port 1883.
+1770130869: New client connected from 172.18.0.5:40727 as ai_guard_python (p4, c1, k60).
+1770130869: Client ai_guard_python disconnected.
+1770131596: mosquitto version 2.1.0 terminating
+1770131596: Saving in-memory database to /mosquitto/data//mosquitto.db.
